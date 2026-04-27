@@ -1,0 +1,37 @@
+instance: /home/soh/02_prog/srip/benchmark/2022benchmark/benchmark/color04/myciel5.col
+vertices: 47
+edges: 236
+complement_edges: 845
+solver_status: OPTIMAL
+clique_count: 24
+clique_sizes: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]
+objective_value: 24
+optimality_proven: true
+best_proved_lower_bound: 24
+wall_time_sec: 27.549
+conflicts: 39572
+branches: 108394
+clique[001]: 2 42
+clique[002]: 3 41
+clique[003]: 4 44
+clique[004]: 5 43
+clique[005]: 6 45
+clique[006]: 7 37
+clique[007]: 8 36
+clique[008]: 9 39
+clique[009]: 10 38
+clique[010]: 11 40
+clique[011]: 12 46
+clique[012]: 13 31
+clique[013]: 14 30
+clique[014]: 15 33
+clique[015]: 16 32
+clique[016]: 17 34
+clique[017]: 18 26
+clique[018]: 19 25
+clique[019]: 20 28
+clique[020]: 21 27
+clique[021]: 22 29
+clique[022]: 23 35
+clique[023]: 24 47
+clique[024]: 1

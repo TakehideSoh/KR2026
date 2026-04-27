@@ -1,0 +1,2 @@
+name,vertices,edges,cliques,ratio,max_clique,min_clique,avg_clique
+hc-power-11,21,28,11,1.91,3,1,1.91

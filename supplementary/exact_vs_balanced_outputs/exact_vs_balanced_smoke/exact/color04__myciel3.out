@@ -1,0 +1,19 @@
+instance: /home/soh/02_prog/srip/benchmark/2022benchmark/benchmark/color04/myciel3.col
+vertices: 11
+edges: 20
+complement_edges: 35
+solver_status: OPTIMAL
+clique_count: 6
+clique_sizes: [2, 2, 2, 2, 2, 1]
+objective_value: 6
+optimality_proven: true
+best_proved_lower_bound: 6
+wall_time_sec: 0.003
+conflicts: 0
+branches: 0
+clique[001]: 2 8
+clique[002]: 3 7
+clique[003]: 4 10
+clique[004]: 5 9
+clique[005]: 6 11
+clique[006]: 1

@@ -1,0 +1,15 @@
+instance: /home/soh/02_prog/srip/benchmark/2022benchmark/benchmark/sp/sp001.col
+vertices: 13
+edges: 66
+complement_edges: 12
+solver_status: OPTIMAL
+clique_count: 2
+clique_sizes: [7, 6]
+objective_value: 2
+optimality_proven: true
+best_proved_lower_bound: 2
+wall_time_sec: 0.001
+conflicts: 0
+branches: 0
+clique[001]: 1 2 3 4 5 6 7
+clique[002]: 8 9 10 11 12 13

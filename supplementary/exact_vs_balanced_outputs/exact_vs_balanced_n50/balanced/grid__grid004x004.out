@@ -1,0 +1,2 @@
+name,vertices,edges,cliques,ratio,max_clique,min_clique,avg_clique
+grid004x004,16,24,10,1.60,2,1,1.60

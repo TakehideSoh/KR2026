@@ -1,0 +1,27 @@
+instance: /home/soh/02_prog/srip/benchmark/2022benchmark/benchmark/color04/1-FullIns_3.col
+vertices: 30
+edges: 100
+complement_edges: 335
+solver_status: OPTIMAL
+clique_count: 14
+clique_sizes: [3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+objective_value: 14
+optimality_proven: true
+best_proved_lower_bound: 14
+wall_time_sec: 0.232
+conflicts: 63
+branches: 598
+clique[001]: 7 8 9
+clique[002]: 25 28 30
+clique[003]: 1 2
+clique[004]: 3 6
+clique[005]: 4 5
+clique[006]: 10 20
+clique[007]: 11 19
+clique[008]: 12 24
+clique[009]: 13 23
+clique[010]: 14 22
+clique[011]: 15 21
+clique[012]: 16 29
+clique[013]: 17 27
+clique[014]: 18 26

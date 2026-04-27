@@ -1,0 +1,2 @@
+name,vertices,edges,cliques,ratio,max_clique,min_clique,avg_clique
+2-Insertions_3,37,72,22,1.68,2,1,1.68

@@ -1,0 +1,17 @@
+instance: /home/soh/02_prog/srip/benchmark/2022benchmark/benchmark/handcrafted/hc-toyyes-01.col
+vertices: 7
+edges: 7
+complement_edges: 14
+solver_status: OPTIMAL
+clique_count: 4
+clique_sizes: [2, 2, 2, 1]
+objective_value: 4
+optimality_proven: true
+best_proved_lower_bound: 4
+wall_time_sec: 0.001
+conflicts: 0
+branches: 0
+clique[001]: 2 7
+clique[002]: 3 4
+clique[003]: 5 6
+clique[004]: 1

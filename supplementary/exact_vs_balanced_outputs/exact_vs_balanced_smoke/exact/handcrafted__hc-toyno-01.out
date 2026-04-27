@@ -1,0 +1,16 @@
+instance: /home/soh/02_prog/srip/benchmark/2022benchmark/benchmark/handcrafted/hc-toyno-01.col
+vertices: 6
+edges: 9
+complement_edges: 6
+solver_status: OPTIMAL
+clique_count: 3
+clique_sizes: [2, 2, 2]
+objective_value: 3
+optimality_proven: true
+best_proved_lower_bound: 3
+wall_time_sec: 0.001
+conflicts: 0
+branches: 0
+clique[001]: 1 4
+clique[002]: 2 5
+clique[003]: 3 6

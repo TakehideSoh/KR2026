@@ -1,0 +1,13 @@
+instance,vertices,edges,exact_status,exact_optimality_proven,exact_clique_count,exact_best_lower_bound,exact_wall_time_sec,exact_runsolver_wall_time_sec,exact_timed_out,balanced_clique_count,balanced_ratio,balanced_wall_time_sec,balanced_timed_out,balanced_minus_exact,exact_output,balanced_output
+color04/1-FullIns_3.col,30,100,OPTIMAL,true,14,14,0.232,0.194271,false,16,1.88,0.038554,false,2,exact/color04__1-FullIns_3.out,balanced/color04__1-FullIns_3.out
+color04/myciel3.col,11,20,OPTIMAL,true,6,6,0.003,0.124883,false,7,1.57,0.034509,false,1,exact/color04__myciel3.out,balanced/color04__myciel3.out
+color04/myciel4.col,23,71,OPTIMAL,true,12,12,0.102,0.177003,false,15,1.53,0.039689,false,3,exact/color04__myciel4.out,balanced/color04__myciel4.out
+color04/queen5_5.col,25,160,OPTIMAL,true,5,5,0.112,0.13827,false,5,5.00,0.031126,false,0,exact/color04__queen5_5.out,balanced/color04__queen5_5.out
+grid/grid004x004.col,16,24,OPTIMAL,true,8,8,0.011,0.15939,false,10,1.60,0.034713,false,2,exact/grid__grid004x004.out,balanced/grid__grid004x004.out
+handcrafted/hc-power-11.col,21,28,OPTIMAL,true,9,9,0.016,0.13861,false,11,1.91,0.040609,false,2,exact/handcrafted__hc-power-11.out,balanced/handcrafted__hc-power-11.out
+handcrafted/hc-square-01.col,14,18,OPTIMAL,true,6,6,0.004,0.136744,false,7,2.00,0.040409,false,1,exact/handcrafted__hc-square-01.out,balanced/handcrafted__hc-square-01.out
+handcrafted/hc-square-02.col,24,33,OPTIMAL,true,10,10,0.053,0.120682,false,11,2.18,0.032182,false,1,exact/handcrafted__hc-square-02.out,balanced/handcrafted__hc-square-02.out
+handcrafted/hc-toyno-01.col,6,9,OPTIMAL,true,3,3,0.001,0.150711,false,3,2.00,0.03548,false,0,exact/handcrafted__hc-toyno-01.out,balanced/handcrafted__hc-toyno-01.out
+handcrafted/hc-toyyes-01.col,7,7,OPTIMAL,true,4,4,0.001,0.180253,false,4,1.75,0.043877,false,0,exact/handcrafted__hc-toyyes-01.out,balanced/handcrafted__hc-toyyes-01.out
+sp/sp001.col,13,66,OPTIMAL,true,2,2,0.001,0.153552,false,2,6.50,0.036382,false,0,exact/sp__sp001.out,balanced/sp__sp001.out
+sp/sp002.col,26,150,OPTIMAL,true,4,4,0.145,0.138679,false,5,5.20,0.045199,false,1,exact/sp__sp002.out,balanced/sp__sp002.out

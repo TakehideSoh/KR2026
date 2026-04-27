@@ -1,0 +1,11 @@
+[package]
+name = "srip"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+clique_partition = { path = "../../clique4rust" }
+cadical-sys-v3 = { path = "../../cadical-sys-v3" }
+
+[profile.release]
+debug = true

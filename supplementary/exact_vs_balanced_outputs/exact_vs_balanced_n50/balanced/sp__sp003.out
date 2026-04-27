@@ -1,0 +1,2 @@
+name,vertices,edges,cliques,ratio,max_clique,min_clique,avg_clique
+sp003,39,234,8,4.88,8,1,4.88

@@ -1,0 +1,11 @@
+[package]
+name = "analyze_graph_cliques"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "analyze_graph_cliques"
+path = "src/main.rs"
+
+[dependencies]
+clique_partition = { path = "clique4rust" }

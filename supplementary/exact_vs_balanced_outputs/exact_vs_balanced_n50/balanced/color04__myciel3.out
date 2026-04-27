@@ -1,0 +1,2 @@
+name,vertices,edges,cliques,ratio,max_clique,min_clique,avg_clique
+myciel3,11,20,7,1.57,2,1,1.57

@@ -1,0 +1,69 @@
+runsolver version 3.4.1 (svn: 3018) Copyright (C) 2010-2013 Olivier ROUSSEL
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+NUMA information:
+  number of nodes: 1
+  memory of node 0: 63745 MiB (14672 MiB free)
+  node distances:
+     10
+
+command line: /usr/local/bin/runsolver -W 60 -w /home/soh/02_prog/srip/tmp/exact_vs_balanced_smoke/balanced/color04__queen5_5.watch -o /home/soh/02_prog/srip/tmp/exact_vs_balanced_smoke/balanced/color04__queen5_5.out /home/soh/02_prog/srip/target/debug/analyze_graph_cliques --csv /home/soh/02_prog/srip/benchmark/2022benchmark/benchmark/color04/queen5_5.col 
+
+running on 14 cores: 0-13
+
+Enforcing wall clock limit (soft limit, will send SIGTERM then SIGKILL): 60 seconds
+Linux 6.8.0-101-generic
+solver pid=1051497, runsolver pid=1051496
+Current StackSize limit: 8192 KiB
+
+
+[startup+0.011072 s]
+# the end of solver process 1051497 was just reported to runsolver
+# cumulated CPU time of all completed processes:  user=0.006795 s, system=0.003883 s
+
+Solver just ended.
+??? end of watcher thread
+Dumping a history of the last processes samples
+
+Child status: 0
+Real time (s): 0.011216
+CPU time (s): 0.010678
+CPU user time (s): 0.006795
+CPU system time (s): 0.003883
+CPU usage (%): 95.2031
+Max. virtual memory (cumulated for all children) (KiB): 0
+Max. memory (cumulated for all children) (KiB): 0
+
+getrusage(RUSAGE_CHILDREN,...) data:
+user time used= 0.006795
+system time used= 0.003883
+maximum resident set size= 2304
+integral shared memory size= 0
+integral unshared data size= 0
+integral unshared stack size= 0
+page reclaims= 118
+page faults= 0
+swaps= 0
+block input operations= 0
+block output operations= 8
+messages sent= 0
+messages received= 0
+signals received= 0
+voluntary context switches= 1
+involuntary context switches= 1
+
+
+# summary of solver processes directly reported to runsolver:
+#   pid: 1051497
+#   total CPU time (s): 0.010678
+#   total CPU user time (s): 0.006795
+#   total CPU system time (s): 0.003883
+
+??? end of timestamper thread
+runsolver used 0.031126 second user time and 0.079323 second system time
+
+The end

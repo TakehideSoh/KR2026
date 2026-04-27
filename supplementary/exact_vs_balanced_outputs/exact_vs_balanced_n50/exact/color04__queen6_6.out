@@ -1,0 +1,19 @@
+instance: /home/soh/02_prog/srip/benchmark/2022benchmark/benchmark/color04/queen6_6.col
+vertices: 36
+edges: 290
+complement_edges: 340
+solver_status: OPTIMAL
+clique_count: 6
+clique_sizes: [6, 6, 6, 6, 6, 6]
+objective_value: 6
+optimality_proven: true
+best_proved_lower_bound: 6
+wall_time_sec: 0.025
+conflicts: 0
+branches: 0
+clique[001]: 1 2 3 4 5 6
+clique[002]: 7 8 9 10 11 12
+clique[003]: 13 14 15 16 17 18
+clique[004]: 19 20 21 22 23 24
+clique[005]: 25 26 27 28 29 30
+clique[006]: 31 32 33 34 35 36

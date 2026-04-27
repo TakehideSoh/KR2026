@@ -1,0 +1,19 @@
+instance: /home/soh/02_prog/srip/benchmark/2022benchmark/benchmark/handcrafted/hc-square-01.col
+vertices: 14
+edges: 18
+complement_edges: 73
+solver_status: OPTIMAL
+clique_count: 6
+clique_sizes: [3, 3, 2, 2, 2, 2]
+objective_value: 6
+optimality_proven: true
+best_proved_lower_bound: 6
+wall_time_sec: 0.004
+conflicts: 0
+branches: 0
+clique[001]: 5 7 8
+clique[002]: 6 9 10
+clique[003]: 1 2
+clique[004]: 3 4
+clique[005]: 11 12
+clique[006]: 13 14

@@ -1,0 +1,21 @@
+instance: /home/soh/02_prog/srip/benchmark/2022benchmark/benchmark/grid/grid004x004.col
+vertices: 16
+edges: 24
+complement_edges: 96
+solver_status: OPTIMAL
+clique_count: 8
+clique_sizes: [2, 2, 2, 2, 2, 2, 2, 2]
+objective_value: 8
+optimality_proven: true
+best_proved_lower_bound: 8
+wall_time_sec: 0.011
+conflicts: 0
+branches: 0
+clique[001]: 1 5
+clique[002]: 2 3
+clique[003]: 4 8
+clique[004]: 6 7
+clique[005]: 9 10
+clique[006]: 11 12
+clique[007]: 13 14
+clique[008]: 15 16

@@ -1,0 +1,14 @@
+[package]
+name = "clique_partition"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "clique_partition"
+path = "src/lib.rs"
+
+[[bin]]
+name = "clique_partition"
+path = "src/main.rs"
+
+[dependencies]

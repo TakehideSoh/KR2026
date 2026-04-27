@@ -1,0 +1,31 @@
+instance: /home/soh/02_prog/srip/benchmark/2022benchmark/benchmark/square/hc-square-004-002.col
+vertices: 44
+edges: 63
+complement_edges: 883
+solver_status: OPTIMAL
+clique_count: 18
+clique_sizes: [3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+objective_value: 18
+optimality_proven: true
+best_proved_lower_bound: 18
+wall_time_sec: 0.107
+conflicts: 0
+branches: 0
+clique[001]: 5 6 7
+clique[002]: 10 11 12
+clique[003]: 15 16 17
+clique[004]: 20 21 22
+clique[005]: 25 26 27
+clique[006]: 30 31 32
+clique[007]: 35 36 37
+clique[008]: 40 41 42
+clique[009]: 1 2
+clique[010]: 3 4
+clique[011]: 8 9
+clique[012]: 13 14
+clique[013]: 18 19
+clique[014]: 23 24
+clique[015]: 28 29
+clique[016]: 33 34
+clique[017]: 38 39
+clique[018]: 43 44

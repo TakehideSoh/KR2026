@@ -1,0 +1,2 @@
+name,vertices,edges,cliques,ratio,max_clique,min_clique,avg_clique
+1-FullIns_4,93,593,58,1.60,3,1,1.60

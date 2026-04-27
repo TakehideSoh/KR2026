@@ -1,0 +1,2 @@
+name,vertices,edges,cliques,ratio,max_clique,min_clique,avg_clique
+hc-square-01,14,18,7,2.00,3,1,2.00

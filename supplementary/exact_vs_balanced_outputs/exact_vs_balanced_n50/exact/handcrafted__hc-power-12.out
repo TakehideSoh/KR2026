@@ -1,0 +1,28 @@
+instance: /home/soh/02_prog/srip/benchmark/2022benchmark/benchmark/handcrafted/hc-power-12.col
+vertices: 36
+edges: 51
+complement_edges: 579
+solver_status: OPTIMAL
+clique_count: 15
+clique_sizes: [3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+objective_value: 15
+optimality_proven: true
+best_proved_lower_bound: 15
+wall_time_sec: 0.611
+conflicts: 10
+branches: 2204
+clique[001]: 7 10 11
+clique[002]: 8 12 13
+clique[003]: 9 14 15
+clique[004]: 22 25 26
+clique[005]: 23 27 28
+clique[006]: 24 29 30
+clique[007]: 1 2
+clique[008]: 3 4
+clique[009]: 5 6
+clique[010]: 16 17
+clique[011]: 18 19
+clique[012]: 20 21
+clique[013]: 31 32
+clique[014]: 33 34
+clique[015]: 35 36
